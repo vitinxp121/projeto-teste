@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fale Comigo</title>
+
+<style>
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: #0f172a;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Título */
+h1{
+    text-align: center;
+    color: white;
+    background-color: #007BFF;
+    padding: 15px;
+    text-shadow: 2px 2px 4px #000;
+}
+
+/* Menu */
+nav{
+    background-color: #003366;
+    padding: 15px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin-right: 20px;
+    font-weight: bold;
+}
+
+nav a:hover{
+    color: #66b3ff;
+}
+
+/* Formulário */
+.container{
+    max-width: 700px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+label{
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #003366;
+    font-size: 18px;
+}
+
+input,
+textarea{
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+textarea{
+    resize: vertical;
+    min-height: 150px;
+}
+
+button{
+    background-color: #003366;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+button:hover{
+    background-color: #0055aa;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>FALE COMIGO</h1>
+
+<nav>
+    <a href="indique.php">Indique</a>
+    
+    <a href="redesocial.php">Redes Sociais</a>
+</nav>
+
+<div class="container">
+
+    <form action="processa.php" method="post">
+
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome" required>
+
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="texto">Mensagem:</label>
+        <textarea id="texto" name="texto" required></textarea>
+
+        <button type="submit">Enviar</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
